@@ -1,0 +1,84 @@
+{
+  "records": [
+    {
+      "checksum": "9f2c41aa07b34d1e8c5f02a6b71d93e4c0a5f18b2d6e47a9031bc5d8f27e6a04",
+      "creator": "L. Ferreira",
+      "format": "tiff",
+      "id": "MUS-0001",
+      "location": "Reserve A · Shelf 03",
+      "rights": "public domain",
+      "title": "Harbor at Dawn (oil on canvas)",
+      "year": 1912
+    },
+    {
+      "checksum": "",
+      "creator": "Studio Andrade",
+      "format": "jpeg",
+      "id": "MUS-0002",
+      "location": "Reserve A · Shelf 07",
+      "rights": "museum owned",
+      "title": "Glass-plate negative, market square",
+      "year": 1934
+    },
+    {
+      "checksum": "41bd90e27c5a4f06a18d3b72e95c04f6a7d21b83c509e64f1a28d7b35c90e612",
+      "creator": "M. Costa",
+      "format": "wav",
+      "id": "MUS-0003",
+      "location": "Reserve B · Shelf 01",
+      "rights": "donor agreement 2019",
+      "title": "Oral history interview, tape 12",
+      "year": 1988
+    },
+    {
+      "checksum": "c8e17a",
+      "creator": "Museum AV team",
+      "format": "wmv",
+      "id": "MUS-0004",
+      "location": "Reserve B · Shelf 05",
+      "rights": "unknown",
+      "title": "Exhibition walkthrough video",
+      "year": 2004
+    },
+    {
+      "checksum": "",
+      "creator": "",
+      "format": "swf",
+      "id": "MUS-0005",
+      "location": "",
+      "rights": "?",
+      "title": "Interactive kiosk, old town model",
+      "year": 0
+    },
+    {
+      "checksum": "7a03d5f19b624e80a4c17d2f90b63e58a1c47d09b3e652f84a10c9d73e56b284",
+      "creator": "Conservation dept.",
+      "format": "pdf",
+      "id": "MUS-0006",
+      "location": "Reserve C · Shelf 02",
+      "rights": "museum owned",
+      "title": "Restoration report, altarpiece",
+      "year": 2016
+    },
+    {
+      "checksum": "",
+      "creator": "Conservation dept.",
+      "format": "doc",
+      "id": "MUS-0006",
+      "location": "Reserve C · Shelf 02",
+      "rights": "museum owned",
+      "title": "Restoration report (duplicate export)",
+      "year": 2016
+    },
+    {
+      "checksum": "d51f08a93c724b6e05a19d38f2c47b60e83a15d94f07c26b51a8e03d69f42c75",
+      "creator": "",
+      "format": "png",
+      "id": "MUS-0007",
+      "location": "",
+      "rights": "excavation permit 2021",
+      "title": "Ceramic vessel, excavation lot 44",
+      "year": 0
+    }
+  ]
+}
